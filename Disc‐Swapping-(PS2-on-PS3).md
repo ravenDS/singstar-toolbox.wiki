@@ -19,8 +19,8 @@ Not all PS3 editions can load all PS2 discs. As for other guides, the **recommen
 A good practice is to keep all the extracted PS2 folders in one single directory. 
 
 For example, using the PS3 internal drive, structure could be:
-- `/dev_hdd0/SINGSTAR/80S` - SingStar 80s Edition (PS2)
-- `/dev_hdd0/SINGSTAR/POPHITS2` - SingStar Pop Hits 2 (PS2)
+- `/dev_hdd0/SINGSTAR/80S/` - SingStar 80s Edition (PS2)
+- `/dev_hdd0/SINGSTAR/POPHITS2/` - SingStar Pop Hits 2 (PS2)
 
 Etc...
 
@@ -35,7 +35,7 @@ Now, edit this URL with your own path, in order to mount the PS2 folder as a vir
 <br />`http://<your-PS3-IP>/mount_ps2/<path to folder>/`
 
 In my case, the final URL would be something like:
-<br />`http://192.168.1.148/mount_ps2/dev_hdd0/SINGSTAR/80S`
+<br />`http://192.168.1.148/mount_ps2/dev_hdd0/SINGSTAR/80S/`
 
 Access the URL, wait for the page to load. Wait 3 seconds and insert the **official PS2 disc (any game)** in the PS3 disc drive.
 
