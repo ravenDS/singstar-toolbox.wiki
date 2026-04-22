@@ -29,7 +29,7 @@ Etc...
 - Launch your SingStar PS3 game using webMAN, open disc swap mode by pressing SELECT
 - On another device connected to the same network, access `http://(your-PS3-IP)/` (webMAN MOD interface)
 - At the top of webMAN interface, select **Unmount** to eject the PS3 virtual disc (currently our PS3 SingStar).
-<br />The on-screen message will change to "Insert a SingStar Disc"
+<br />The message on PS3 screen will change to "Insert a SingStar Disc"
 
 Now, edit this URL with your own path, in order to mount the PS2 folder as a virtual PS2 disc:
 <br />`http://<your-PS3-IP>/mount_ps2/<path to folder>/`
@@ -37,6 +37,6 @@ Now, edit this URL with your own path, in order to mount the PS2 folder as a vir
 In my case, the final URL would be something like:
 <br />`http://192.168.1.148/mount_ps2/dev_hdd0/SINGSTAR/80S`
 
-Acces the URL. Wait 3 seconds and insert the **official PS2 disc (any game)** in the PS3 disc drive.
+Access the URL, wait for the page to load. Wait 3 seconds and insert the **official PS2 disc (any game)** in the PS3 disc drive.
 
 Your PS2 disc will load inside the PS3 edition. Enjoy!
