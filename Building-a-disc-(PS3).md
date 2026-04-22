@@ -35,7 +35,8 @@ Please make sure your computer has enough free disk space for the extraction bef
 
 - Open the **ISO** tab and select **Extract (+ Decrypt) ISO data...**
 - Browse to the desired ISO file. SST will automatically prompt you to decrypt it if needed.
-- Once the process is complete, browse to **(extracted folder)/PS3_GAME/USRDIR/** and **delete all `.PKD` files**. **DO NOT** remove `.PKF` files.
+- Once the process is complete, browse to **(extracted folder)/PS3_GAME/USRDIR/** and **delete all `.PKD` files**.
+<br/>**DO NOT** remove `.PKF` files.
 - Rename **(extracted folder)** to the game code (for example: **/BCES00617/**).
 - Transfer this folder to **/dev_hdd0/GAMES/** on your PS3 using your preferred method.
 
