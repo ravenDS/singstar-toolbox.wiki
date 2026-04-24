@@ -31,7 +31,12 @@ While the extracted ISO data can be launched from any drive, the **Song Library*
 ## Decrypting & Extracting Data
 SST supports both encrypted and decrypted ISO images. While decryption and extraction are automated, advanced users are free to handle this process themselves. Transfer to the PS3 must be done manually.
 
-Please make sure your computer has enough free disk space for the extraction before continuing.
+- Transfer the prepared game data to **/dev_hdd0/GAMES/** on your PS3 using your preferred method.
+
+## Manual process
+Here is the detailed process in case you want to do it yourself:
+
+_Please make sure your computer has enough free disk space for the extraction before continuing._
 
 - Open the **ISO** tab and select **Extract (+ Decrypt) ISO data...**
 - Browse to the desired ISO file. SST will automatically prompt you to decrypt it if needed.
@@ -57,9 +62,6 @@ Once the build process is complete, follow the final step to transfer your new s
 ## Transferring Data
 The Song Library must follow a specific folder structure in order to be loaded by SingStar.
 
-**YOU CANNOT USE AN EXTERNAL DRIVE TO STORE THIS DATA. IT WILL NOT LOAD.**
-
-- Rename your previously built folder to **Export**, and place it inside another folder named **FileSystem**.
 - Transfer the **FileSystem** folder to **/dev_hdd0/** on your PS3 using your preferred method.
 
 If all steps are followed correctly, the final folder structure should be:
