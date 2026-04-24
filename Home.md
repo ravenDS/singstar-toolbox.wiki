@@ -1,3 +1,9 @@
 SingStar Toolbox is a tool to manage your SingStar PS3 song library, convert UltraStar songs to SingStar, and create playable PS2 ISOs.
 
-[Getting Started (recommended)](https://github.com/RavenDS/singstar-toolbox/wiki/Getting-Started-(Setup-&-Requirements))
+- [Getting Started (recommended)](Getting-Started-(Setup-&-Requirements))
+- [Building PS3 discs](Building-a-disc-(PS2))
+- [Building PS3 data](Building-a-disc-(PS3))
+
+Additional guides:
+- [Disc swapping tutorial (PS2 on PS3)](Disc‐Swapping-(PS2-on-PS3))
+
