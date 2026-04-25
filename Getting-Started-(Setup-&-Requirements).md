@@ -16,6 +16,8 @@ Before getting started, please make sure your UltraStar song library meets the f
 ## Importing Songs
 You can import one song at a time using the '**+**' button _(alternatively, File > Add Song)_, or import all songs in a directory by browsing to a folder _('**...**' button)_.
 
+Imported songs can be in UltraStar .txt format, [SST2 format](SST2-files-(PS2)) or [SST3 format](SST3-files-(PS3)).
+
 > Folder import includes all subdirectories.
 
 ## Navigating Songs & Workflow
