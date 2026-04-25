@@ -30,16 +30,17 @@ While the extracted ISO data can be launched from any drive, the **Song Library*
 
 ## Decrypting & Extracting Data
 SST supports both encrypted and decrypted ISO images. While decryption and extraction are automated, advanced users are free to handle this process themselves. Transfer to the PS3 must be done manually.
-
-- Transfer the prepared game data to **/dev_hdd0/GAMES/** on your PS3 using your preferred method.
-
-## Manual process
-Here is the detailed process in case you want to do it yourself:
-
 _Please make sure your computer has enough free disk space for the extraction before continuing._
 
 - Open the **ISO** tab and select **Extract (+ Decrypt) ISO data...**
 - Browse to the desired ISO file. SST will automatically prompt you to decrypt it if needed.
+- When prompted to "prepare game data", choose yes
+- Transfer the prepared game data folder to **/dev_hdd0/GAMES/** on your PS3 using your preferred method.
+
+## Manual process
+Here is the detailed process in case you want to do it yourself:
+
+- Decrypt/extract the ISO
 - Once the process is complete, browse to **(extracted folder)/PS3_GAME/USRDIR/** and **delete all `.PKD` files**.
 <br/>**DO NOT** remove `.PKF` files.
 - Rename **(extracted folder)** to the game code (for example: **/BCES00617/**).
