@@ -24,7 +24,7 @@ You can import one song at a time using the '**+**' button _(alternatively, File
 - If a song’s `.txt` file was edited after being added to the list, **refresh the song list** using **Songs > Refresh songs list**.
 
 ### Color Codes
-- A song shown in **Red** indicates that its BPM is too high, and must be edited before it can be converted.
+- A song shown in **Light Red** indicates that its BPM is too high, and must be edited before it can be converted.
 - A song shown in **Blue** indicates [SST2 format](https://github.com/RavenDS/singstar-toolbox/wiki/SST2-files-(PS2)).
 - A song shown in **Dark Red** indicates [SST3 format](https://github.com/RavenDS/singstar-toolbox/wiki/SST3-files-(PS3)).
 
