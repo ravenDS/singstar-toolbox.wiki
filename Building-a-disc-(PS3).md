@@ -10,7 +10,7 @@ PS3 versions are technically superior to PS2 discs, as they can hold a **virtual
 ## Requirements
 
 ### Disc Image
-**Dumping a PS3 SingStar disc** is required for the initial setup. The correct way to do this is to obtain a disc and dump it from your PS3 Blu-ray drive using appropriate software.
+**A Base PS3 SingStar disc** is required for the initial setup. The correct way to do this is to obtain a disc and dump it from your PS3 Blu-ray drive using appropriate software.
 
 At the time of writing, one edition is confirmed to work and is **the only one fully supported**:
 
@@ -22,14 +22,14 @@ It does not matter whether your system is NTSC or PAL. Do not pick a base editio
 
 _**Note:** Using other editions as a base will cause issues & incompatibilities._
 
-### MultiMan
-[**MultiMan**](https://store.brewology.com/ahomebrew.php?brewid=24) is required to launch the extracted folder on PS3. **WebMAN** does not appear to handle this task properly.
+### MultiMan/WebMAN
+[**MultiMan**](https://store.brewology.com/ahomebrew.php?brewid=24) is required to launch the extracted folder on PS3. [**WebMAN**](https://github.com/aldostools/webman-mod/releases) is also an option.
 
 ### Internal Disk Storage
 While the extracted ISO data can be launched from any drive, the **Song Library** (`FileSystem` folder) must be placed at the root of the internal PS3 hard drive. Please make sure there is enough free disk space for your intended use.
 
 ## Decrypting & Extracting Data
-SST supports both encrypted and decrypted ISO images. While decryption and extraction are automated, advanced users are free to handle this process themselves. Transfer to the PS3 must be done manually.
+SST supports both encrypted and decrypted ISO images. Transfer to the PS3 must be done manually.
 _Please make sure your computer has enough free disk space for the extraction before continuing._
 
 - Open the **ISO** tab and select **Extract (+ Decrypt) ISO data...**
@@ -38,7 +38,7 @@ _Please make sure your computer has enough free disk space for the extraction be
 - Transfer the prepared game data folder to **/dev_hdd0/GAMES/** on your PS3 using your preferred method.
 
 ## Manual process
-Here is the detailed process in case you want to do it yourself:
+While decryption and extraction are automated, advanced users are free to handle this process themselves. Here is the detailed process in case you want to do it yourself:
 
 - Decrypt/extract the ISO
 - Once the process is complete, browse to **(extracted folder)/PS3_GAME/USRDIR/** and **delete all `.PKD` files**.
@@ -72,6 +72,6 @@ If all steps are followed correctly, the final folder structure should be:
 > The folder names are case-sensitive. Make sure they are named exactly **/FileSystem/Export/**.
 
 ## Launching the Game
-Launch SingStar via MultiMan. Your song library should now be available.
+Launch SingStar via MultiMan/WebMAN. Your song library should now be available.
 
 Enjoy!
