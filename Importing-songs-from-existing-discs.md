@@ -14,9 +14,9 @@ Open the **Disc Import** window from the **ISO** tab > **Import songs from ISO..
 Select the songs you want to convert, then proceed.
 
 ## Output formats
-Songs can be converted to [SST2 (PS2 format)](SST2-files-(PS2)) or [SST3 (PS3 format)](SST3-files-(PS3)).
+Songs can be exported to [SST2 (PS2 format)](SST2-files-(PS2)) or [SST3 (PS3 format)](SST3-files-(PS3)).
 
-Please note that exporting PS2 songs to PS3 format **may take longer** due to the **audio conversion process**.
+Please note that exporting to a different format than the original (PS2->PS3 or PS3->PS2) may take longer due to the conversion process.
 
 ## Using the songs
 SST2 and SST3 files can then be imported to the main grid. Check out [Getting Started (importing songs)](Getting-Started-(Setup-&-Requirements)#importing-songs) for more info.
