@@ -7,11 +7,8 @@ Another **mandatory requirement** is to **download the latest version of ffmpeg.
 
 ## Song Requirements
 Before getting started, please make sure your UltraStar song library meets the following requirements:
-- Each song **MUST** have **at least one video file**. Songs that use online videos or audio only (no video) are not supported.
+- Each song **MUST** have **at least one video OR audio file**. Songs that use online videos are not supported.
 - Each song **MUST** have artwork in **JPG, BMP, or PNG** format.
-- Each song **MUST** have a **BPM lower than 340**. _This is a SingStar limitation that **cannot** be circumvented._
-
-> If BPM is higher than 340, use [Karedi](https://github.com/Nianna/Karedi) to divide BPM. Other editors may break lyric timing and/or cause video sync issues.
 
 ## Importing Songs
 You can import one song at a time using the '**+**' button _(alternatively, File > Add Song)_, or import all songs in a directory by browsing to a folder _('**...**' button)_.
@@ -28,9 +25,8 @@ You can also [convert songs from existing SingStar discs](https://github.com/Rav
 - If a song’s `.txt` file was edited after being added to the list, **refresh the song list** using **Songs > Refresh songs list**.
 
 ### Color Codes
-- A song shown in **Light Red** indicates that its BPM is too high, and must be edited before it can be converted.
 - A song shown in **Blue** indicates [SST2 format](https://github.com/RavenDS/singstar-toolbox/wiki/SST2-files-(PS2)).
-- A song shown in **Dark Red** indicates [SST3 format](https://github.com/RavenDS/singstar-toolbox/wiki/SST3-files-(PS3)).
+- A song shown in **Red** indicates [SST3 format](https://github.com/RavenDS/singstar-toolbox/wiki/SST3-files-(PS3)).
 
 ## Building Data
 Once your song list is fully set up, select the target console (**PS2** or **PS3**) and click the **MAKE DISC** button.
