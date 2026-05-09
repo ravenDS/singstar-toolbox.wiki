@@ -37,6 +37,10 @@ _Please make sure your computer has enough free disk space for the extraction be
 - When prompted to "prepare game data", choose yes
 - Transfer the prepared game data folder to **/dev_hdd0/GAMES/** on your PS3 using your preferred method.
 
+If all steps are followed correctly, the PS3 folder structure should be:
+
+**/dev_hdd0/GAMES/BCES00617**
+
 ## Manual process
 While decryption and extraction are automated, advanced users are free to handle this process themselves. Here is the detailed process in case you want to do it yourself:
 
