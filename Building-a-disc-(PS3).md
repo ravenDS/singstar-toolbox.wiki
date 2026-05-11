@@ -12,15 +12,13 @@ PS3 versions are technically superior to PS2 discs, as they can hold a **virtual
 ### Disc Image
 **A Base PS3 SingStar disc** is required for the initial setup. The correct way to do this is to obtain a disc and dump it from your PS3 Blu-ray drive using appropriate software.
 
-At the time of writing, one edition is confirmed to work and is **the only one fully supported**:
+At the time of writing, **only one edition is supported**:
 
 > **BCES00617** - SingStar Starter Pack (Europe) — CRC32: `1CABE00C`
 
-However, SST also supports decrypting other SingStar PS3 discs. Attempting to decrypt any other type of PS3 dump with SST will fail.
+It does not matter whether your system is NTSC or PAL. Do not pick another base edition based on that factor.
 
-It does not matter whether your system is NTSC or PAL. Do not pick a base edition based on that factor.
-
-_**Note:** Using other editions as a base will cause issues & incompatibilities._
+**Note:** Using other editions as a base will cause issues & incompatibilities. We **WILL NOT** provide assistance for any other edition than the one mentioned here. Do not report "bugs" for other base editions. 
 
 ### MultiMan/WebMAN
 [**MultiMan**](https://store.brewology.com/ahomebrew.php?brewid=24) is required to launch the extracted folder on PS3. [**WebMAN**](https://github.com/aldostools/webman-mod/releases) is also an option.
