@@ -33,5 +33,5 @@ Once your song list is fully set up, select the target console (**PS2** or **PS3
 
 Please refer to the corresponding articles for the next steps:
 - [Building a disc (PS2)](https://github.com/RavenDS/singstar-toolbox/wiki/Building-a-disc-(PS2))
-- [Building a song library (PS3, local)](https://github.com/RavenDS/singstar-toolbox/wiki/Building-a-disc-(PS3))
+- [Building a song library (PS3, local)](https://github.com/RavenDS/singstar-toolbox/wiki/Building-a-Library-(PS3))
 - Updating an existing library (PS3, FTP)
