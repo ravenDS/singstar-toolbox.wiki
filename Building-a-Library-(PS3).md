@@ -9,17 +9,20 @@ PS3 versions are technically superior to PS2 discs, as they can hold an **unlimi
 
 ### Disc Image
 **A PS3 SingStar disc image (ISO)** is required for the initial setup. It can be encrypted or decrypted, both work.
-
-At the time of writing, **only one edition is supported**:
-
+> [!IMPORTANT]
+> At the time of writing, **only one edition is supported**:
+>
 > **BCES00617** - SingStar Starter Pack (Europe) — CRC32: `1CABE00C`
 
 It does not matter whether your system is NTSC or PAL. Do not pick another base edition based on that factor.
 
-**Note:** Using other editions as a base will cause issues, incompatibilities and will most likely fail due to various factors. We **WILL NOT** provide assistance for any other edition than the one mentioned here. Please do not report "bugs" for other base editions. 
+> [!WARNING]
+> Using other editions as a base will cause issues, incompatibilities and will most likely fail due to various factors. We **WILL NOT** provide assistance for any other edition than the one mentioned here. Please do not report "bugs" for other base editions. 
+
 
 ### Internal Disk Storage
-While the extracted ISO data can be launched from any drive, the **Song Library** (`FileSystem` folder) **MUST** be placed at the root of the internal PS3 hard drive. Please make sure there is enough free disk space for your intended use.
+> [!IMPORTANT]
+> While the extracted ISO data can be launched from any drive, the **Song Library** (`FileSystem` folder) **MUST** be placed at the root of the internal PS3 hard drive. Please make sure there is enough free disk space for your intended use.
 
 ### MultiMan/WebMAN
 [**MultiMan**](https://store.brewology.com/ahomebrew.php?brewid=24) is required to launch the extracted folder on PS3. [**WebMAN**](https://github.com/aldostools/webman-mod/releases) is also an option.
@@ -30,12 +33,13 @@ _Please make sure your computer has enough free disk space for the extraction be
 
 - Open the **ISO** tab and select **Extract (+ Decrypt) ISO data...**
 - Browse to the desired ISO file. SST will automatically prompt you to decrypt it if needed.
-- When prompted to **"Prepare Game Data"**, choose **Yes**
-- Transfer the prepared game data folder to **/dev_hdd0/GAMES/** on your PS3 using your preferred method.
+- **⚠️ CRUCIAL:** When prompted to **"Prepare Game Data"**, choose **Yes**
+- Transfer the prepared **BCES00617** folder to **/dev_hdd0/GAMES/** on your PS3 using your preferred method.
 
-If all steps are followed correctly, the PS3 game folder structure should be:
-
-**/dev_hdd0/GAMES/BCES00617**
+> [!TIP]
+> If all steps are followed correctly, the PS3 game folder structure should be:
+>
+> **/dev_hdd0/GAMES/BCES00617**
 
 ## Step 2: Building Song Library
 Building PS3 data is straightforward. There are no additional options, as almost everything is handled by the PS3 at runtime.  
@@ -50,11 +54,14 @@ The Song Library must follow a specific folder structure in order to be loaded b
 
 - Transfer the **FileSystem** folder to **/dev_hdd0/** on your PS3 using your preferred method.
 
-If all steps are followed correctly, the final folder structure should be:
+The folder names are case-sensitive. Make sure they are named exactly **/FileSystem/Export/**.
 
-**/dev_hdd0/FileSystem/Export/config.xml**
+> [!TIP]
+> If all steps are followed correctly, the final folder structure should be:
+>
+> **/dev_hdd0/FileSystem/Export/config.xml**
+>
 
-> The folder names are case-sensitive. Make sure they are named exactly **/FileSystem/Export/**.
 
 ## Launching the Game
 Launch SingStar via MultiMan/WebMAN. Your song library should now be available.
