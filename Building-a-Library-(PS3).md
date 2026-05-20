@@ -64,6 +64,10 @@ The folder names are case-sensitive. Make sure they are named exactly **/FileSys
 
 
 ## Launching the Game
-Launch SingStar via MultiMan/WebMAN. Your song library should now be available.
+Launch SingStar via MultiMan/WebMAN. 
+> [!IMPORTANT]
+> When prompted to **install SingStar Update 6.00**, choose **Yes**. This is needed to load the song library.
+
+Your song library should now be available.
 
 Enjoy!
