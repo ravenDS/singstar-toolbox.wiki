@@ -1,73 +1,94 @@
-Building a **PS3 Song Library** requires a one-time setup in order to work properly.
+# Building a PS3 Song Library
 
-PS3 versions are technically superior to PS2 discs, as they can hold an **unlimited number of songs** and **use less disk space** thanks to different video and audio formats.
+Building a **PS3 Song Library** requires a one-time setup to ensure everything works correctly.
 
-- If you are building PS3 data for the first time, follow this guide.
-- If you want to update an existing PS3 song library via FTP, [check out this article](FTP) _(in construction)_.
+PS3 versions are technically superior to PS2 discs, as they support an **unlimited number of songs** while **using less disk space** thanks to more efficient video and audio formats.
+
+- If this is your first time building a PS3 song library, follow this guide.
+- If you want to update an existing PS3 song library via FTP, [see this article](FTP) *(currently under construction)*.
 
 ## Requirements
 
-### Disc Image
-**A PS3 SingStar disc image (ISO)** is required for the initial setup. It can be encrypted or decrypted, both work.
-> [!IMPORTANT]
-> At the time of writing, **only one edition is supported**:
->
-> **BCES00617** - SingStar Starter Pack (Europe) — CRC32: `1CABE00C`
+### MultiMan / WebMAN
 
-It does not matter whether your system is NTSC or PAL. Do not pick another base edition based on that factor.
+[**MultiMan (mmCM)**](https://store.brewology.com/ahomebrew.php?brewid=24) is required to launch the extracted game folder on a PS3. [**WebMAN**](https://github.com/aldostools/webman-mod/releases) is also supported.
+
+### Base Edition
+
+A **PS3 SingStar disc image (ISO)** is required for the initial setup. Both encrypted and decrypted ISOs are supported.
+
+> [!IMPORTANT]
+> At the time of writing, the following two editions are **confirmed to work and are recommended**:
+>
+> **BCES00617** – SingStar Starter Pack (Europe) — CRC32: `1CABE00C`<br />
+> **BCES02025** – SingStar Ultimate Party (Europe) – Patched (see [below](#ultimate-party--singstar-app))
+
+The PS3 system region (NTSC/PAL) does **not** affect compatibility with European editions or the in-game frame rate. There is no need to choose a different edition based on your console's region.
 
 > [!WARNING]
-> Using other editions as a base will cause issues, incompatibilities and will most likely fail due to various factors. We **WILL NOT** provide assistance for any other edition than the one mentioned here. Please do not report "bugs" for other base editions. 
+> Support for other base editions may vary, and we may not be able to provide support for every edition. Regardless of the edition used, the game **must** be updated to the latest available version (for example, **v6.00** for **SingStar Starter Pack**) in order to load custom song libraries.
 
+#### Ultimate Party / SingStar App
 
-### Internal Disk Storage
-> [!IMPORTANT]
-> While the extracted ISO data can be launched from any drive, the **Song Library** (`FileSystem` folder) **MUST** be placed at the root of the internal PS3 hard drive. Please make sure there is enough free disk space for your intended use.
+**SingStar Ultimate Party** and the **SingStar App** now support custom song libraries thanks to recently released patches. These patches are bundled with a pre-patched disc image, allowing Ultimate Party/App users to skip **Step 3 (Decrypting & Extracting the ISO Data)** entirely.
 
-### MultiMan/WebMAN
-[**MultiMan**](https://store.brewology.com/ahomebrew.php?brewid=24) is required to launch the extracted folder on PS3. [**WebMAN**](https://github.com/aldostools/webman-mod/releases) is also an option.
+**[Download the patches and instructions (Reddit)](https://www.reddit.com/r/SingStar/s/TKb1wbvPEo)**
 
-## Step 1: Decrypting & Extracting ISO Data
-SST supports both encrypted and decrypted ISO images. Transfer to the PS3 must be done manually.
-_Please make sure your computer has enough free disk space for the extraction before continuing._
+These patches were created by the original author, u/Shy_Guy_1980. Full credit goes to them!
 
-- Open the **ISO** tab and select **Extract (+ Decrypt) ISO data...**
-- Browse to the desired ISO file. SST will automatically prompt you to decrypt it if needed.
-- **⚠️ CRUCIAL:** When prompted to **"Prepare Game Data"**, choose **Yes**
-- Transfer the prepared **BCES00617** folder to **/dev_hdd0/GAMES/** on your PS3 using your preferred method.
+## Step 1: Building the Song Library
 
-> [!TIP]
-> If all steps are followed correctly, the PS3 game folder structure should be:
->
-> **/dev_hdd0/GAMES/BCES00617**
+Building PS3 data is straightforward. The language and menu music can be changed later in the in-game settings.
 
-## Step 2: Building Song Library
-Building PS3 data is straightforward. There are no additional options, as almost everything is handled by the PS3 at runtime.  
-Language and menu music can be switched in the in-game settings.
+Select **"PS3 (build local)"** from the dropdown menu, then click **"Build PS3 Data"**.
 
-Please note that **all contents** of the selected output directory **will be deleted**. Make sure all important data has been backed up before selecting an output directory.
+> [!WARNING]
+> **All contents** of the selected output directory **will be deleted**. Make sure any important files have been backed up before selecting an output directory.
 
-Once the build process is complete, follow the final step to transfer your new song library to your PS3.
+Once the build process is complete, continue to the next step to transfer the song library to your PS3.
 
-## Step 3: Transferring Song Library
-The Song Library must follow a specific folder structure in order to be loaded by SingStar.
+## Step 2: Transferring the Song Library
 
-- Transfer the **FileSystem** folder to **/dev_hdd0/** on your PS3 using your preferred method.
+Although the extracted game data can be launched from any drive, the **Song Library** (`FileSystem` folder) **must** be placed in the root of the PS3's internal hard drive.
 
-The folder names are case-sensitive. Make sure they are named exactly **/FileSystem/Export/**.
+Make sure your PS3 has enough free disk space before transferring the files.
+
+Copy the **FileSystem** folder to **`/dev_hdd0/`** using your preferred transfer method.
+
+Folder names are case-sensitive. Ensure the final path is exactly:
+
+**`/FileSystem/Export/`**
 
 > [!TIP]
-> If all steps are followed correctly, the final folder structure should be:
+> If everything has been transferred correctly, the folder structure should be:
 >
-> **/dev_hdd0/FileSystem/Export/config.xml**
+> **`/dev_hdd0/FileSystem/Export/config.xml`**
+
+## Step 3: Decrypting & Extracting the ISO Data
+
+SST supports both encrypted and decrypted ISO images. The extracted files must be transferred to the PS3 manually.
+
+*Before continuing, make sure your computer has enough free disk space to extract the ISO.*
+
+- Open the **ISO** tab and select **Extract (+ Decrypt) ISO Data...**
+- Browse to the desired ISO. If it is encrypted, SST will automatically prompt you to decrypt it.
+- **⚠️ IMPORTANT:** When prompted to **"Prepare Game Data"**, select **Yes**.
+- Transfer the prepared **BCESxxxxx** folder to **`/dev_hdd0/GAMES/`** on your PS3 using your preferred transfer method.
+
+> [!TIP]
+> If everything has been transferred correctly, the game folder structure should be:
 >
+> **`/dev_hdd0/GAMES/BCESxxxxx`**
 
+## Step 4: Launching the Game
 
-## Launching the Game
-Launch SingStar via MultiMan/WebMAN. 
+Launch SingStar using **MultiMan** or **WebMAN**.
+
 > [!IMPORTANT]
-> When prompted to **install SingStar Update 6.00**, choose **Yes**. This is needed to load the song library.
+> If prompted to install **SingStar Update 6.00**, select **Yes**. This update is required for **SingStar Starter Pack** and several other editions to load custom song libraries.
+>
+> If your song library still does not appear, you may need to install the latest available update for your specific edition manually.
 
-Your song library should now be available.
+Your custom song library should now be available.
 
 Enjoy!
