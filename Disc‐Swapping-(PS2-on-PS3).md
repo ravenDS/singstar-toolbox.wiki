@@ -8,8 +8,9 @@ This guide does not apply to custom PS2 discs. Currently only **official PS2 Sin
 - A LAN (local) connection
 
 ### PS3 version
-Not all PS3 editions can load all PS2 discs. As for other guides, the **recommended PS3 edition** is:
-> **BCES00617** - SingStar Starter Pack (Europe) — CRC32: `1CABE00C`
+Not all PS3 editions can load all PS2 discs. As for other guides, the **recommended PS3 editions** are:
+> **BCES00617** - SingStar Starter Pack (Europe) — CRC32: `1CABE00C`<br />
+> **BCES02025** – SingStar Ultimate Party (Europe) – [Patched version](https://github.com/ravenDS/singstar-toolbox/wiki/Building-a-Library-(PS3)#ultimate-party--singstar-app)
 
 ## Preparing the ISO
 - Extract PS2 ISO contents to a folder
