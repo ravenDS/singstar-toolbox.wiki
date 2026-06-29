@@ -1,5 +1,3 @@
-# Building a PS3 Song Library
-
 Building a **PS3 Song Library** requires a one-time setup to ensure everything works correctly.
 
 PS3 versions are technically superior to PS2 discs, as they support an **unlimited number of songs** while **using less disk space** thanks to more efficient video and audio formats.
