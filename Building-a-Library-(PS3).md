@@ -23,10 +23,10 @@ A **PS3 SingStar disc image (ISO)** is required for the initial setup. Both encr
 > **BCES00617** – SingStar Starter Pack (Europe) — CRC32: `1CABE00C`<br />
 > **BCES02025** – SingStar Ultimate Party (Europe) – Patched (see [below](#ultimate-party--singstar-app))
 
-The PS3 system region (NTSC/PAL) does **not** affect compatibility with European editions or the in-game frame rate. There is no need to choose a different edition based on your console's region.
+The PS3 system region (NTSC/PAL) does not affect compatibility with European editions or the in-game frame rate. There is no need to choose a different edition based on your console's region.
 
 > [!WARNING]
-> Support for other base editions may vary, and we may not be able to provide support for every edition. Regardless of the edition used, the game **must** be updated to the latest available version (for example, **v6.00** for **SingStar Starter Pack**) in order to load custom song libraries.
+> Support for other base editions may vary, and we may not be able to provide support for every edition. Regardless of the edition used, the game must be updated to the latest available version in order to load custom song libraries (e.g. v6.00 for SingStar Starter Pack) .
 
 #### Ultimate Party / SingStar App
 
@@ -42,10 +42,10 @@ Building PS3 data is straightforward. The language and menu music can be changed
 
 Select **"PS3 (build local)"** from the dropdown menu, then click **"Build PS3 Data"**.
 
-> [!WARNING]
-> **All contents** of the selected output directory **will be deleted**. Make sure any important files have been backed up before selecting an output directory.
-
 Once the build process is complete, continue to the next step to transfer the song library to your PS3.
+
+> [!IMPORTANT]
+> **All contents** of the selected output directory **will be deleted**. Make sure any important files have been backed up before selecting an output directory.
 
 ## Step 2: Transferring the Song Library
 
