@@ -2,7 +2,7 @@ This guide does not apply to custom PS2 discs. Currently only **official PS2 Sin
 
 ## Requirements
 - [webMAN MOD](https://github.com/aldostools/webman-mod/releases) installed on your PS3 **(mandatory)**
-- An **official PS2 disc** (any game will work)
+- An **official, physical PS2 disc** (any game will work)
 - An ISO of the desired SingStar PS2 disc
 - A tool to extract the PS2 ISO contents (WinRAR works fine)
 - A LAN (local) connection
