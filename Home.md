@@ -2,6 +2,7 @@ SingStar Toolbox is a tool to manage your SingStar PS3 song library, convert Ult
 
 - [Getting Started (recommended)](Getting-Started-(Setup-&-Requirements))
 - [Importing songs from SingStar discs](Importing-songs-from-existing-discs)
+- [Importing songs from DLC](Importing-DLC-songs)
 - [Building PS2 discs](Building-a-disc-(PS2))
 - [Building PS3 Library](Building-a-Library-(PS3))
 
