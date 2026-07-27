@@ -16,7 +16,7 @@ You can import one song at a time using the '**+**' button _(alternatively, File
 
 Imported songs can be in UltraStar .txt format, [SST2 format](SST2-files-(PS2)), [SST3 format](SST3-files-(PS3)) or [SSTD format](SSTD-files-(PS3-&-PS4)).
 
-You can also [convert songs from existing SingStar discs](https://github.com/RavenDS/singstar-toolbox/wiki/Importing-songs-from-existing-discs/) to the SST2 or SST3 format.
+You can also [convert songs from existing SingStar discs](https://github.com/RavenDS/singstar-toolbox/wiki/Importing-songs-from-existing-discs/) to the SST2 or SST3 format, or [convert DLC songs](Importing-DLC-songs) to the SSTD format.
 
 
 ## Navigating Songs & Workflow
