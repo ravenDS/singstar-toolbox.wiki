@@ -83,9 +83,11 @@ SST supports both encrypted and decrypted ISO images. The extracted files must b
 Launch SingStar using **MultiMan** or **WebMAN**.
 
 > [!IMPORTANT]
-> If prompted to install **SingStar Update 6.00**, select **Yes**. This update is required for **SingStar Starter Pack** and several other editions to load custom song libraries.
+> When prompted to install **SingStar Update 6.00**, select **Yes**. This update is required for **SingStar Starter Pack** and several other editions to load custom song libraries. 
+> 
+> Prompt doesn't appear? [**Download the Starter Pack update PKG here**](https://archive.org/download/PS3_NOINTRO_EUR_7/SingStar%20Starter%20Pack%20%28Europe%29%20%28v6.00%29%20%28BCES00617%29%20%28Disc%29%20%28Update%29.zip)
 >
-> If your song library still does not appear, you may need to install the latest available update for your specific edition manually.
+> If using another edition, you may need to install the latest available update for your edition manually.
 
 Your custom song library should now be available.
 
